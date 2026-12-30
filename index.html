@@ -113,7 +113,7 @@
           "name": "Wura — Envoi de francs CFA en euros",
           "url": "https://send.wura-pay.com/",
           "description": "Service de transfert d'argent d'Afrique vers l'Europe : payez en Mobile Money (franc CFA), le bénéficiaire reçoit des euros sur son compte bancaire. Taux de conversion fixe 1 € = 655,957 FCFA.",
-          "areaServed": ["BJ", "SN", "CI", "BF", "GH", "CM", "KE", "TG", "ML"],
+          "areaServed": ["BJ", "CI", "SN", "TG", "BF", "ML"],
           "provider": { "@id": "https://send.wura-pay.com/#org" },
           "currenciesAccepted": "XOF",
           "feesAndCommissionsSpecification": "Frais de service bas et affichés avant paiement."
@@ -172,7 +172,7 @@
               "name": "Ai-je besoin d'un compte bancaire pour envoyer du CFA en euro ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Non. Vous payez avec votre Mobile Money (MTN, Moov, Orange, M-Pesa…). Aucun compte ni carte bancaire n'est nécessaire côté expéditeur. Seul le bénéficiaire reçoit les euros sur son compte."
+                "text": "Non. Vous payez avec votre Mobile Money (MTN, Moov, Orange, Wave…). Aucun compte ni carte bancaire n'est nécessaire côté expéditeur. Seul le bénéficiaire reçoit les euros sur son compte."
               }
             },
             {
@@ -292,7 +292,7 @@
               <div class="step-body">
                 <h3 data-i18n="how.s1.t">Vous payez par Mobile Money</h3>
                 <p data-i18n="how.s1.d">
-                  MTN, Moov, Orange, M-Pesa… Vous validez le paiement depuis votre téléphone,
+                  MTN, Moov, Orange, Wave… Vous validez le paiement depuis votre téléphone,
                   comme un transfert Mobile Money habituel.
                 </p>
               </div>
@@ -438,7 +438,7 @@
                 sans bureau de change, sans compte bancaire pour envoyer.
               </p>
               <ul class="rate-points">
-                <li data-i18n="rate.p1">Vous payez en Mobile Money (MTN, Moov, Orange, M-Pesa…)</li>
+                <li data-i18n="rate.p1">Vous payez en Mobile Money (MTN, Moov, Orange, Wave…)</li>
                 <li data-i18n="rate.p2">Taux fixe, sans marge cachée sur le change</li>
                 <li data-i18n="rate.p3">Le bénéficiaire reçoit des euros en quelques minutes</li>
               </ul>
@@ -468,7 +468,7 @@
                 </span>
                 <div>
                   <h3 data-i18n="co.from.t">Vous payez depuis</h3>
-                  <p class="coverage-sub" data-i18n="co.from.d">Par Mobile Money ou transfert local, dans ces pays</p>
+                  <p class="coverage-sub" data-i18n="co.from.d">Par Mobile Money, dans ces six pays</p>
                 </div>
               </header>
               <ul class="chip-list" id="fromCountries"></ul>
@@ -637,7 +637,7 @@
       </div>
     </footer>
 
-    <script src="/app.js?v=5" defer></script>
+    <script src="/app.js?v=6" defer></script>
     <script src="/motion.js?v=2" defer></script>
   </body>
 </html>

@@ -65,7 +65,7 @@
       'how.lead': "Vous n'avez besoin que de votre Mobile Money, du nom et de l'IBAN de votre proche.",
       'how.s1.t': 'Vous payez par Mobile Money',
       'how.s1.d':
-        'MTN, Moov, Orange, M-Pesa… Vous validez le paiement depuis votre téléphone, comme un transfert Mobile Money habituel.',
+        'MTN, Moov, Orange, Wave… Vous validez le paiement depuis votre téléphone, comme un transfert Mobile Money habituel.',
       'how.s2.t': 'Wura convertit et livre',
       'how.s2.d':
         "Votre paiement est converti et viré automatiquement sur le compte bancaire de votre bénéficiaire. Aucune manipulation de votre part.",
@@ -124,14 +124,14 @@
       'rate.aside.t': 'Convertir, c’est bien. Envoyer, c’est mieux.',
       'rate.aside.d':
         'Un convertisseur affiche un taux. Wura va plus loin : vous envoyez réellement vos francs CFA et votre proche reçoit des euros sur son compte bancaire — sans bureau de change, sans compte bancaire pour envoyer.',
-      'rate.p1': 'Vous payez en Mobile Money (MTN, Moov, Orange, M-Pesa…)',
+      'rate.p1': 'Vous payez en Mobile Money (MTN, Moov, Orange, Wave…)',
       'rate.p2': 'Taux fixe, sans marge cachée sur le change',
       'rate.p3': 'Le bénéficiaire reçoit des euros en quelques minutes',
       'rate.cta': 'Envoyer avec l’app Wura',
       'co.eyebrow': 'Couverture',
       'co.title': "D'où vous envoyez, où l'on reçoit",
       'co.from.t': 'Vous payez depuis',
-      'co.from.d': 'Par Mobile Money ou transfert local, dans ces pays',
+      'co.from.d': 'Par Mobile Money, dans ces six pays',
       'co.to.t': 'Le bénéficiaire reçoit',
       'co.to.d': "Sur un compte bancaire, dans l'une de ces devises",
       'co.more': 'Retrait bancaire pris en charge dans plus de 160 pays via nos partenaires régulés.',
@@ -207,7 +207,7 @@
       'how.lead': "You only need your Mobile Money, plus your recipient's name and IBAN.",
       'how.s1.t': 'You pay with Mobile Money',
       'how.s1.d':
-        'MTN, Moov, Orange, M-Pesa… You approve the payment from your phone, just like a regular Mobile Money transfer.',
+        'MTN, Moov, Orange, Wave… You approve the payment from your phone, just like a regular Mobile Money transfer.',
       'how.s2.t': 'Wura converts and delivers',
       'how.s2.d':
         'Your payment is converted and sent automatically to your recipient’s bank account. Nothing to handle on your side.',
@@ -266,14 +266,14 @@
       'rate.aside.t': 'Converting is good. Sending is better.',
       'rate.aside.d':
         'A converter just shows a rate. Wura goes further: you actually send your CFA francs and your loved one receives euros in their bank account — no exchange office, no bank account needed to send.',
-      'rate.p1': 'You pay with Mobile Money (MTN, Moov, Orange, M-Pesa…)',
+      'rate.p1': 'You pay with Mobile Money (MTN, Moov, Orange, Wave…)',
       'rate.p2': 'Fixed rate, no hidden margin on the exchange',
       'rate.p3': 'The recipient receives euros within minutes',
       'rate.cta': 'Send with the Wura app',
       'co.eyebrow': 'Coverage',
       'co.title': 'Where you send from, where they receive',
       'co.from.t': 'You pay from',
-      'co.from.d': 'By Mobile Money or local transfer, in these countries',
+      'co.from.d': 'With Mobile Money, in these six countries',
       'co.to.t': 'Your recipient receives',
       'co.to.d': 'To a bank account, in one of these currencies',
       'co.more': 'Bank withdrawal supported in 160+ countries via our regulated partners.',
@@ -351,23 +351,14 @@
     ],
   };
 
-  // Pays d'envoi (collecte Mobile Money, focus Afrique)
+  // Pays d'envoi : les six pays annoncés sur wura-pay.com/pays-destinataires (garder les deux listes identiques).
   const FROM = [
-    ['🇧🇯', { fr: 'Bénin', en: 'Benin' }, 'Mobile Money'],
-    ['🇸🇳', { fr: 'Sénégal', en: 'Senegal' }, 'Mobile Money'],
-    ['🇨🇮', { fr: "Côte d'Ivoire", en: 'Ivory Coast' }, 'Mobile Money'],
-    ['🇧🇫', { fr: 'Burkina Faso', en: 'Burkina Faso' }, 'Mobile Money'],
-    ['🇰🇪', { fr: 'Kenya', en: 'Kenya' }, 'M-Pesa'],
-    ['🇬🇭', { fr: 'Ghana', en: 'Ghana' }, 'Mobile Money'],
-    ['🇨🇲', { fr: 'Cameroun', en: 'Cameroon' }, 'Mobile Money'],
-    ['🇹🇿', { fr: 'Tanzanie', en: 'Tanzania' }, 'Mobile Money'],
-    ['🇺🇬', { fr: 'Ouganda', en: 'Uganda' }, 'Mobile Money'],
-    ['🇿🇲', { fr: 'Zambie', en: 'Zambia' }, 'Mobile Money'],
-    ['🇬🇦', { fr: 'Gabon', en: 'Gabon' }, 'Mobile Money'],
-    ['🇨🇬', { fr: 'Congo', en: 'Congo' }, 'Mobile Money'],
-    ['🇨🇩', { fr: 'RD Congo', en: 'DR Congo' }, 'Mobile Money'],
-    ['🇬🇲', { fr: 'Gambie', en: 'Gambia' }, 'Mobile Money'],
-    ['🇱🇷', { fr: 'Liberia', en: 'Liberia' }, 'Mobile Money'],
+    ['🇧🇯', { fr: 'Bénin', en: 'Benin' }],
+    ['🇨🇮', { fr: "Côte d'Ivoire", en: 'Ivory Coast' }],
+    ['🇸🇳', { fr: 'Sénégal', en: 'Senegal' }],
+    ['🇹🇬', { fr: 'Togo', en: 'Togo' }],
+    ['🇧🇫', { fr: 'Burkina Faso', en: 'Burkina Faso' }],
+    ['🇲🇱', { fr: 'Mali', en: 'Mali' }],
   ];
 
   // Devises de réception RÉELLEMENT livrées (28/10) : euro, livre, franc suisse, dollar US et canadien.
@@ -424,7 +415,7 @@
     if (!track) return;
     const item = (c) =>
       `<span class="marquee-item"><span class="flag" aria-hidden="true">${c[0]}</span>${c[1][lang]}</span>`;
-    const seq = FROM.map(item).join('');
+    const seq = FROM.map(item).join('').repeat(3); // ×3 : six pays ne remplissent pas un grand écran
     track.innerHTML = seq + seq; // ×2 → translateX(-50%) boucle sans couture
   }
 
