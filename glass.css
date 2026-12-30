@@ -180,3 +180,8 @@ a.app-badge strong { color: inherit; }
 .converter-cta { text-align: center; }
 main { overflow-x: clip; }
 .card-copy h2, .biz-copy h2 { font-size: clamp(32px, 4.2vw, 50px); line-height: 1.06; }
+
+/* Bandeau cookies : même verre */
+body #wura-consent-bar { border: 0; border-radius: 28px; padding: 14px 16px; background: rgba(255, 255, 255, 0.84); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: var(--rim), 0 24px 50px -20px rgba(35, 32, 47, 0.4); gap: 10px 16px; }
+body #wura-consent-bar button { border-color: transparent; background: rgba(35, 32, 47, 0.08); min-height: 44px; }
+body #wura-consent-bar .wcb-accept { background: var(--ink); }
