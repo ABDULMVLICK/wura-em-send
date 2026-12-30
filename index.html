@@ -72,7 +72,9 @@
     />
     <meta name="twitter:image" content="https://send.wura-pay.com/brand/wura-og-1080.png" />
 
-    <link rel="stylesheet" href="/styles.css?v=4" />
+    <link rel="preload" as="image" href="/3d/hero.webp" imagesrcset="/3d/hero-700.webp 700w, /3d/hero.webp 1200w" imagesizes="(max-width: 611px) 108vw, 660px" fetchpriority="high" />
+    <link rel="stylesheet" href="/styles.css?v=5" />
+    <link rel="stylesheet" href="/glass.css?v=2" />
     <script>
       // no-js → js le plus tôt possible (évite le flash), + thème avant paint
       document.documentElement.classList.remove('no-js');
@@ -188,25 +190,12 @@
     </script>
   </head>
   <body>
-    <!-- Noise overlay -->
-    <svg class="noise" aria-hidden="true" width="100%" height="100%">
-      <filter id="noiseFilter">
-        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch" />
-      </filter>
-      <rect width="100%" height="100%" filter="url(#noiseFilter)" />
-    </svg>
-    <div class="cursor-glow" aria-hidden="true"></div>
 
     <!-- ═══════════════ HEADER ═══════════════ -->
     <header class="header" id="header">
       <div class="header-inner container">
         <a class="brand" href="#top" aria-label="Wura">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 6l3 12 3-9 3 9 3-12" />
-              <path d="M18 6l3 12" opacity="0.55" />
-            </svg>
-          </span>
+          <span class="brand-mark" aria-hidden="true">W</span>
           <span class="brand-word">Wura</span>
         </a>
 
@@ -236,14 +225,6 @@
     <main id="top">
       <!-- ═══════════════ HERO ═══════════════ -->
       <section class="hero">
-        <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
-        <div class="hero-overlay" aria-hidden="true"></div>
-        <svg class="hero-wire" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.6" aria-hidden="true">
-          <rect x="0.5" y="0.5" width="199" height="199" />
-          <path d="M0 0l200 200M200 0L0 200" />
-          <rect x="50" y="50" width="100" height="100" />
-          <circle cx="100" cy="100" r="50" />
-        </svg>
         <div class="container hero-inner">
           <h1 class="hero-title">
             <span class="word" data-i18n="hero.t1">Envoyez du franc CFA.</span>
@@ -270,6 +251,7 @@
             </a>
           </div>
 
+          <img class="obj hero-obj" src="/3d/hero.webp" srcset="/3d/hero-700.webp 700w, /3d/hero.webp 1200w" sizes="(max-width: 611px) 108vw, 660px" width="1200" height="1200" alt="" fetchpriority="high" />
           <ul class="hero-trust reveal" aria-label="Points clés">
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
@@ -284,9 +266,6 @@
               <span data-i18n="hero.trust3">Sans compte bancaire pour envoyer</span>
             </li>
           </ul>
-        </div>
-        <div class="scroll-indicator reveal" aria-hidden="true">
-          <span></span>
         </div>
       </section>
 
@@ -309,6 +288,7 @@
 
           <div class="steps">
             <article class="step-card reveal" data-step="01">
+              <img class="obj" src="/3d/etape1.webp" srcset="/3d/etape1-560.webp 560w, /3d/etape1.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <div class="step-body">
                 <h3 data-i18n="how.s1.t">Vous payez par Mobile Money</h3>
                 <p data-i18n="how.s1.d">
@@ -319,6 +299,7 @@
             </article>
 
             <article class="step-card reveal" data-step="02">
+              <img class="obj" src="/3d/balance.webp" srcset="/3d/balance-560.webp 560w, /3d/balance.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <div class="step-body">
                 <h3 data-i18n="how.s2.t">Wura convertit et livre</h3>
                 <p data-i18n="how.s2.d">
@@ -328,6 +309,7 @@
             </article>
 
             <article class="step-card reveal" data-step="03">
+              <img class="obj" src="/3d/etape3.webp" srcset="/3d/etape3-560.webp 560w, /3d/etape3.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <div class="step-body">
                 <h3 data-i18n="how.s3.t">Le bénéficiaire reçoit des euros</h3>
                 <p data-i18n="how.s3.d">
@@ -354,15 +336,7 @@
             <a class="btn-primary" href="#download" data-app-cta data-magnetic data-ripple><span data-i18n="card.cta">Obtenir ma carte</span></a>
             <p class="card-note" data-i18n="card.note">Disponible dans l'application, après vérification de votre identité.</p>
           </div>
-          <div class="vcard-wrap reveal" aria-hidden="true">
-            <div class="vcard">
-              <span class="vcard-orb vcard-orb--v"></span>
-              <span class="vcard-orb vcard-orb--s"></span>
-              <div class="vcard-top"><span class="vcard-brand">wura</span><span class="vcard-tag" data-i18n="card.virtual">Virtuelle</span></div>
-              <div class="vcard-balance"><small data-i18n="card.balance">Solde</small><strong>125,00 $</strong></div>
-              <div class="vcard-bottom"><span class="vcard-num">•••• •••• •••• 4821</span><span class="vcard-visa">VISA</span></div>
-            </div>
-          </div>
+          <img class="obj side-obj" src="/3d/carte.webp" srcset="/3d/carte-560.webp 560w, /3d/carte.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
         </div>
       </section>
 
@@ -487,6 +461,7 @@
 
           <div class="coverage">
             <article class="coverage-card reveal">
+              <img class="obj  obj-wide" src="/3d/afrique.webp" srcset="/3d/afrique-560.webp 560w, /3d/afrique.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <header class="coverage-card-head">
                 <span class="coverage-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8 6 8 10 12 14c4-4 4-8 0-12z"/><path d="M5 13c-2 3-1 6 2 7 1-3 0-5-2-7z"/><path d="M19 13c2 3 1 6-2 7-1-3 0-5 2-7z"/></svg>
@@ -500,6 +475,7 @@
             </article>
 
             <article class="coverage-card reveal">
+              <img class="obj  obj-wide" src="/3d/europe.webp" srcset="/3d/europe-560.webp 560w, /3d/europe.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <header class="coverage-card-head">
                 <span class="coverage-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
@@ -525,22 +501,26 @@
           </div>
 
           <div class="advantages">
-            <article class="adv-card reveal" data-tilt>
+            <article class="adv-card reveal">
+              <img class="obj" src="/3d/etape2.webp" srcset="/3d/etape2-560.webp 560w, /3d/etape2.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <span class="adv-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
               <h3 data-i18n="why.a1.t">Payez avec le Mobile Money</h3>
               <p data-i18n="why.a1.d">Aucune carte bancaire, aucun compte bancaire nécessaire pour envoyer. Vous utilisez l'argent déjà sur votre téléphone.</p>
             </article>
-            <article class="adv-card reveal" data-tilt>
+            <article class="adv-card reveal">
+              <img class="obj" src="/3d/valider.webp" srcset="/3d/valider-560.webp 560w, /3d/valider.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <span class="adv-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13H11l-1 9 8.5-11H12z"/></svg></span>
               <h3 data-i18n="why.a2.t">Rapide et simple</h3>
               <p data-i18n="why.a2.d">Un envoi se fait en quelques minutes, en quelques écrans. Pas de paperasse, pas d'agence à visiter.</p>
             </article>
-            <article class="adv-card reveal" data-tilt>
+            <article class="adv-card reveal">
+              <img class="obj" src="/3d/garantie.webp" srcset="/3d/garantie-560.webp 560w, /3d/garantie.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <span class="adv-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
               <h3 data-i18n="why.a3.t">Sécurisé et transparent</h3>
               <p data-i18n="why.a3.d">Le montant reçu s'affiche avant de payer. Les fonds sont acheminés via des partenaires régulés, sans mauvaise surprise.</p>
             </article>
-            <article class="adv-card reveal" data-tilt>
+            <article class="adv-card reveal">
+              <img class="obj" src="/3d/recu.webp" srcset="/3d/recu-560.webp 560w, /3d/recu.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
               <span class="adv-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
               <h3 data-i18n="why.a4.t">Frais bas</h3>
               <p data-i18n="why.a4.d">Un coût réduit et clair sur chaque envoi, pour que le maximum arrive à votre proche.</p>
@@ -568,23 +548,14 @@
             </div>
             <p class="card-note" data-i18n="biz.note">Réservé aux entreprises (RCCM et IFU requis). Les particuliers ne sont pas éligibles.</p>
           </div>
-          <div class="biz-mock reveal" aria-hidden="true">
-            <div class="biz-mock-head"><span data-i18n="biz.m.head">Paiement fournisseur</span><span class="biz-pill" data-i18n="biz.m.ok">Approuvé</span></div>
-            <p class="biz-mock-to">Durand Matériaux SAS<small data-i18n="biz.m.via">Virement SEPA · France</small></p>
-            <p class="biz-mock-amount"><span data-i18n="biz.m.amt">8 450,00 €</span><small data-i18n="biz.m.cfa">5 542 837 F CFA au taux fixe de 655,957</small></p>
-            <ul class="biz-mock-rows">
-              <li><span data-i18n="biz.m.inv">Facture</span><strong>FAC-2026-118.pdf</strong></li>
-              <li><span data-i18n="biz.m.why">Motif</span><strong data-i18n="biz.m.whyv">Commande de matériaux</strong></li>
-              <li><span data-i18n="biz.m.delay">Délai habituel</span><strong data-i18n="biz.m.delayv">1 à 2 jours ouvrés</strong></li>
-            </ul>
-            <div class="biz-mock-flow"><span data-i18n="biz.m.prep">Préparé · Comptabilité</span><span data-i18n="biz.m.appr">Approuvé · Direction</span></div>
-          </div>
+          <img class="obj side-obj" src="/3d/business.webp" srcset="/3d/business-560.webp 560w, /3d/business.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
         </div>
       </section>
 
       <!-- ═══════════════ TRUST ═══════════════ -->
       <section class="section" id="trust">
         <div class="container trust-wrap reveal">
+          <img class="obj trust-obj" src="/3d/securite.webp" srcset="/3d/securite-560.webp 560w, /3d/securite.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
           <span class="eyebrow" data-i18n="trust.eyebrow">Confiance</span>
           <h2 data-i18n="trust.title">Une infrastructure sérieuse derrière chaque envoi</h2>
           <p class="section-lead" data-i18n="trust.d">
@@ -598,6 +569,7 @@
       <!-- ═══════════════ FAQ ═══════════════ -->
       <section class="section section-alt" id="faq">
         <div class="container faq-wrap">
+          <img class="obj faq-obj" src="/3d/question.webp" srcset="/3d/question-560.webp 560w, /3d/question.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
           <div class="section-head reveal">
             <span class="eyebrow" data-i18n="faq.eyebrow">Questions fréquentes</span>
             <h2 data-i18n="faq.title">Ce que vous vous demandez</h2>
@@ -609,6 +581,7 @@
       <!-- ═══════════════ FINAL CTA ═══════════════ -->
       <section class="section final-cta" id="download">
         <div class="container final-cta-inner reveal">
+          <img class="obj cta-obj" src="/3d/icone.webp" srcset="/3d/icone-560.webp 560w, /3d/icone.webp 1000w" sizes="(max-width: 860px) 84vw, 520px" width="1000" height="1000" alt="" loading="lazy" decoding="async" data-obj />
           <h2 data-i18n="fc.title">Téléchargez Wura, envoyez en quelques minutes</h2>
           <p data-i18n="fc.sub">L’application Wura est disponible sur iPhone et Android. Vous voyez le montant reçu avant de payer.</p>
           <div class="app-badges">
@@ -624,9 +597,7 @@
       <div class="container footer-inner">
         <div class="footer-brand">
           <a class="brand" href="#top" aria-label="Wura">
-            <span class="brand-mark" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l3 12 3-9 3 9 3-12"/><path d="M18 6l3 12" opacity="0.55"/></svg>
-            </span>
+            <span class="brand-mark" aria-hidden="true">W</span>
             <span class="brand-word">Wura</span>
           </a>
           <p class="footer-tag" data-i18n="foot.tag">Envoi d'argent d'Afrique vers l'Europe, par Mobile Money.</p>
@@ -666,7 +637,7 @@
       </div>
     </footer>
 
-    <script src="/app.js" defer></script>
-    <script src="/motion.js?v=1" defer></script>
+    <script src="/app.js?v=5" defer></script>
+    <script src="/motion.js?v=2" defer></script>
   </body>
 </html>
